@@ -1,0 +1,299 @@
+var movies = [
+  {
+    id: 1,
+    title: "The Legend of Maula Jatt",
+    region: "Pakistani",
+    genre: "Action",
+    rating: 7.6,
+    duration: "2h 33m",
+    language: "Punjabi",
+    price: 1500,
+    image: "https://upload.wikimedia.org/wikipedia/en/6/62/The_Legend_of_Maula_Jatt.jpeg",
+    cast: "Fawad Khan, Mahira Khan, Hamza Ali Abbasi, Humaima Malick",
+    director: "Bilal Lashari",
+    description: "The legendary hero Maula Jatt faces the feared Noori Natt in an epic battle of honour and revenge."
+  },
+  {
+    id: 2,
+    title: "Punjab Nahi Jaungi",
+    region: "Pakistani",
+    genre: "Comedy",
+    rating: 7.0,
+    duration: "2h 40m",
+    language: "Urdu",
+    price: 1200,
+    image: "https://upload.wikimedia.org/wikipedia/en/6/69/Punjab_Nahi_Jaungi.jpg",
+    cast: "Humayun Saeed, Mehwish Hayat, Urwa Hocane",
+    director: "Nadeem Baig",
+    description: "A rich Punjabi farmer marries a modern Karachi girl who refuses to move to his village."
+  },
+  {
+    id: 3,
+    title: "Jawani Phir Nahi Ani",
+    region: "Pakistani",
+    genre: "Comedy",
+    rating: 6.6,
+    duration: "2h 30m",
+    language: "Urdu",
+    price: 1200,
+    image: "https://upload.wikimedia.org/wikipedia/en/f/ff/Jawani_Phir_Nahi_Ani.jpg",
+    cast: "Humayun Saeed, Vasay Chaudhry, Ahmed Ali Butt, Hamza Ali Abbasi",
+    director: "Nadeem Baig",
+    description: "Four married friends escape on a trip to Thailand and end up in non-stop comic trouble."
+  },
+  {
+    id: 4,
+    title: "Waar",
+    region: "Pakistani",
+    genre: "Action",
+    rating: 7.4,
+    duration: "2h 10m",
+    language: "English / Urdu",
+    price: 1200,
+    image: "https://upload.wikimedia.org/wikipedia/en/f/f4/Waar_%28film_poster%29.jpg",
+    cast: "Shaan Shahid, Meesha Shafi, Ali Azmat, Hamza Ali Abbasi",
+    director: "Bilal Lashari",
+    description: "A retired army officer returns to stop a deadly terrorist attack on Pakistan."
+  },
+  {
+    id: 5,
+    title: "3 Idiots",
+    region: "Indian",
+    genre: "Comedy",
+    rating: 8.4,
+    duration: "2h 50m",
+    language: "Hindi",
+    price: 1300,
+    image: "https://upload.wikimedia.org/wikipedia/en/d/df/3_idiots_poster.jpg",
+    cast: "Aamir Khan, R. Madhavan, Sharman Joshi, Kareena Kapoor",
+    director: "Rajkumar Hirani",
+    description: "Two friends search for their lost college buddy who taught them to chase excellence, not marks."
+  },
+  {
+    id: 6,
+    title: "RRR",
+    region: "Indian",
+    genre: "Action",
+    rating: 7.8,
+    duration: "3h 07m",
+    language: "Telugu / Hindi",
+    price: 1500,
+    image: "https://upload.wikimedia.org/wikipedia/en/d/d7/RRR_Poster.jpg",
+    cast: "N.T. Rama Rao Jr., Ram Charan, Alia Bhatt, Ajay Devgn",
+    director: "S. S. Rajamouli",
+    description: "Epic action drama set in pre-independence India."
+  },
+  {
+    id: 16,
+    title: "Ne Zha",
+    region: "Chinese",
+    genre: "Animation",
+    rating: 7.4,
+    duration: "1h 50m",
+    language: "Mandarin",
+    price: 1100,
+    image: "https://upload.wikimedia.org/wikipedia/en/a/a2/Nezha_film_poster.jpg",
+    cast: "Lü Yanting, Han Mo, Chen Hao",
+    director: "Jiaozi",
+    description: "A boy born with demon powers fights his fate to become a hero."
+  },
+  {
+    id: 17,
+    title: "Oppenheimer",
+    region: "American",
+    genre: "Drama",
+    rating: 8.3,
+    duration: "3h 00m",
+    language: "English",
+    price: 1800,
+    image: "https://upload.wikimedia.org/wikipedia/en/4/4a/Oppenheimer_%28film%29.jpg",
+    cast: "Cillian Murphy, Emily Blunt, Matt Damon, Robert Downey Jr.",
+    director: "Christopher Nolan",
+    description: "The story of J. Robert Oppenheimer and the creation of the atomic bomb."
+  },
+  {
+    id: 18,
+    title: "Inception",
+    region: "American",
+    genre: "Sci-Fi",
+    rating: 8.8,
+    duration: "2h 28m",
+    language: "English",
+    price: 1600,
+    image: "https://upload.wikimedia.org/wikipedia/en/2/2e/Inception_%282010%29_theatrical_poster.jpg",
+    cast: "Leonardo DiCaprio, Joseph Gordon-Levitt, Elliot Page, Tom Hardy",
+    director: "Christopher Nolan",
+    description: "A thief who steals secrets through dreams is given one last job: to plant an idea."
+  },
+  {
+    id: 19,
+    title: "Avengers: Endgame",
+    region: "American",
+    genre: "Action",
+    rating: 8.4,
+    duration: "3h 01m",
+    language: "English",
+    price: 1800,
+    image: "https://upload.wikimedia.org/wikipedia/en/0/0d/Avengers_Endgame_poster.jpg",
+    cast: "Robert Downey Jr., Chris Evans, Mark Ruffalo, Scarlett Johansson",
+    director: "Anthony Russo, Joe Russo",
+    description: "The remaining Avengers unite for one final battle to undo Thanos's snap."
+  },
+  {
+    id: 20,
+    title: "Spider-Man: Across the Spider-Verse",
+    region: "American",
+    genre: "Animation",
+    rating: 8.5,
+    duration: "2h 20m",
+    language: "English",
+    price: 1600,
+    image: "https://upload.wikimedia.org/wikipedia/en/b/b4/Spider-Man-_Across_the_Spider-Verse_poster.jpg",
+    cast: "Shameik Moore, Hailee Steinfeld, Oscar Isaac, Jake Johnson",
+    director: "Joaquim Dos Santos, Kemp Powers, Justin K. Thompson",
+    description: "Miles Morales travels across the Multiverse and meets a team of Spider-People."
+  }
+];
+
+var currentMovie = null;
+var tickets = 1;
+var selectedTime = "";
+
+function logoutUser() {
+  localStorage.removeItem("loggedInName");
+}
+
+function posterHTML(movie) {
+  return (
+    '<div class="poster">' +
+    movie.title +
+    '<img src="' +
+    movie.image +
+    '" alt="' +
+    movie.title +
+    '" onerror="this.style.display=\'none\'">' +
+    "</div>"
+  );
+}
+
+function loadMovieDetails() {
+  var params = new URLSearchParams(window.location.search);
+  var id = Number(params.get("id"));
+
+  currentMovie = movies[0];
+  for (var i = 0; i < movies.length; i++) {
+    if (movies[i].id === id) {
+      currentMovie = movies[i];
+    }
+  }
+
+  document.title = "CineTix - " + currentMovie.title;
+  document.querySelector(".details-poster").innerHTML =
+    posterHTML(currentMovie) +
+    '<span class="badge">' +
+    currentMovie.genre +
+    "</span>" +
+    '<span class="badge badge-right">' +
+    currentMovie.region +
+    "</span>";
+
+  document.getElementById("movieTitle").innerText = currentMovie.title;
+  document.getElementById("movieRating").innerText = currentMovie.rating;
+  document.getElementById("movieDuration").innerText = currentMovie.duration;
+  document.getElementById("movieLanguage").innerText = currentMovie.language;
+  document.getElementById("movieDescription").innerText = currentMovie.description;
+  document.getElementById("movieCast").innerText = currentMovie.cast;
+  document.getElementById("movieDirector").innerText = currentMovie.director;
+  document.getElementById("moviePrice").innerText = currentMovie.price;
+
+  var today = new Date().toISOString().split("T")[0];
+  var dateInput = document.getElementById("showDate");
+  dateInput.min = today;
+  dateInput.value = today;
+
+  var times = ["12:00 PM", "3:30 PM", "7:00 PM", "10:30 PM"];
+  var html = "";
+  for (var j = 0; j < times.length; j++) {
+    html +=
+      '<button type="button" class="time-btn" onclick="selectTime(this)">' +
+      times[j] +
+      "</button>";
+  }
+  document.getElementById("showTimes").innerHTML = html;
+
+  if (!localStorage.getItem("loggedInName")) {
+    document.getElementById("loginNotice").classList.remove("hidden");
+  }
+
+  updateTotal();
+}
+
+function selectTime(button) {
+  var allTimes = document.getElementsByClassName("time-btn");
+  for (var i = 0; i < allTimes.length; i++) {
+    allTimes[i].classList.remove("selected-time");
+  }
+  button.classList.add("selected-time");
+  selectedTime = button.innerText;
+}
+
+function changeTickets(amount) {
+  tickets = tickets + amount;
+  if (tickets < 1) {
+    tickets = 1;
+  }
+  if (tickets > 10) {
+    tickets = 10;
+    alert("You can book a maximum of 10 tickets.");
+  }
+  document.getElementById("ticketCount").innerText = tickets;
+  updateTotal();
+}
+
+function updateTotal() {
+  var extra = Number(document.getElementById("seatType").value);
+  var total = (currentMovie.price + extra) * tickets;
+  document.getElementById("totalPrice").innerText = total;
+}
+
+function bookTicket() {
+  var date = document.getElementById("showDate").value;
+  var message = document.getElementById("bookingMessage");
+
+  if (!localStorage.getItem("loggedInName")) {
+    alert("Please login or sign up first to book tickets.");
+    return;
+  }
+  if (date === "") {
+    alert("Please select a date.");
+    return;
+  }
+  if (selectedTime === "") {
+    alert("Please select a show time.");
+    return;
+  }
+
+  var seatSelect = document.getElementById("seatType");
+  var seatName = seatSelect.options[seatSelect.selectedIndex].text.split(" ")[0];
+  var total = document.getElementById("totalPrice").innerText;
+
+  message.innerText =
+    "✅ Booking confirmed! " +
+    tickets +
+    " " +
+    seatName +
+    " ticket(s) for " +
+    currentMovie.title +
+    " on " +
+    date +
+    " at " +
+    selectedTime +
+    ". Total: Rs. " +
+    total;
+}
+
+window.onload = function () {
+  if (document.getElementById("movieTitle")) {
+    loadMovieDetails();
+  }
+};
