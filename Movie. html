@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineTix — Movie Details</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="movie.css" />
+</head>
+<body>
+  <header class="header">
+    <a href="home.html" class="logo">Cine<span>Tix</span></a>
+    <nav class="navbar">
+      <a href="home.html">Home</a>
+      <a href="categories.html">Categories</a>
+      <a href="movie.html" class="active">Book Ticket</a>
+      <a href="login.html" onclick="logoutUser()">Logout</a>
+    </nav>
+  </header>
+
+  <main class="section" style="max-width: 1000px; margin: 0 auto;">
+    <div class="back-buttons">
+      <a href="categories.html" class="btn btn-outline">← Back to Categories</a>
+      <a href="home.html" class="btn btn-outline">🏠 Back to Home</a>
+    </div>
+
+    <section class="details">
+      <div class="details-poster"></div>
+      <div class="details-info">
+        <h1 id="movieTitle">Movie Title</h1>
+        <div class="info-row">
+          <span>⭐ <span id="movieRating">0/10</span></span>
+          <span>⏱ <span id="movieDuration">0</span></span>
+          <span>🌐 <span id="movieLanguage">English</span></span>
+        </div>
+        <p class="description" id="movieDescription">Description here.</p>
+        <p><strong>Cast:</strong> <span id="movieCast">-</span></p>
+        <p><strong>Director:</strong> <span id="movieDirector">-</span></p>
+        <p class="price">Ticket Price: Rs. <span id="moviePrice">0</span></p>
+
+        <div class="booking-box">
+          <h2>Book Your Tickets</h2>
+          <p id="loginNotice" class="hidden" style="margin: 10px 0;">
+            🔒 You must <a href="login.html">login or sign up</a> before booking tickets.
+          </p>
+
+          <div class="row">
+            <div class="col">
+              <label for="showDate">Select Date</label>
+              <input type="date" id="showDate" />
+            </div>
+            <div class="col">
+              <label>Select Show Time</label>
+              <div id="showTimes" class="times"></div>
+            </div>
+          </div>
+
+          <div class="row" style="margin-top: 15px;">
+            <div class="col">
+              <label for="seatType">Seat Type</label>
+              <select id="seatType" onchange="updateTotal()">
+                <option value="0">Standard (no extra)</option>
+                <option value="300">Gold (+Rs. 300)</option>
+                <option value="600">VIP (+Rs. 600)</option>
+              </select>
+            </div>
+            <div class="col">
+              <label>Number of Tickets</label>
+              <div class="counter" style="display:flex; align-items:center; gap:12px;">
+                <button type="button" onclick="changeTickets(-1)">−</button>
+                <span id="ticketCount">1</span>
+                <button type="button" onclick="changeTickets(1)">+</button>
+              </div>
+            </div>
+          </div>
+
+          <p class="total">Total: Rs. <span id="totalPrice">0</span></p>
+          <button type="button" class="btn full" onclick="bookTicket()">Confirm Booking</button>
+          <p id="bookingMessage" class="success"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-box">
+      <h3>🎬 CineTix</h3>
+      <p>Your favourite place to book movie tickets online.</p>
+    </div>
+    <div class="footer-box">
+      <h3>Contact Us</h3>
+      <p>📞 +92 300 1234567</p>
+      <p>✉️ support@cinetix.com</p>
+      <p>📍 Blue Area, Islamabad, Pakistan</p>
+    </div>
+    <div class="footer-box">
+      <h3>Follow Us</h3>
+      <a href="#">Facebook</a>
+      <a href="#">Instagram</a>
+      <a href="#">YouTube</a>
+      <a href="#">X (Twitter)</a>
+    </div>
+    <div class="copyright">CineTix © 2026</div>
+  </footer>
+
+  <script src="movie.js"></script>
+</body>
+</html>
