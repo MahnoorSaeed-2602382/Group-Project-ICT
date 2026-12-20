@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>CineTix - Book Ticket</title>
+    <link rel="stylesheet" href="movie.css">
+</head>
+<body>
+
+    <div class="header">
+        <h2 class="logo">🎬 CineTix</h2>
+        <div class="navbar">
+            <a href="home.html">Home</a>
+            <a href="categories.html">Categories</a>
+            <a href="movie.html#m1" class="active">Book Ticket</a>
+            <a href="index.html">Login</a>
+        </div>
+    </div>
+
+    <a href="categories.html" class="btn back">Back to Categories</a>
+
+    <!-- Movie details (only the clicked movie is shown) -->
+    <div class="details">
+        <div class="movie" id="m1">
+            <img src="https://upload.wikimedia.org/wikipedia/en/6/62/The_Legend_of_Maula_Jatt.jpeg">
+            <div class="info">
+                <h1>The Legend of Maula Jatt</h1>
+                <p><b>Region:</b> Pakistan</p>
+                <p><b>Genre:</b> Action</p>
+                <p><b>Duration:</b> 2h 33m</p>
+                <p><b>Cast:</b> Fawad Khan, Mahira Khan, Hamza Ali Abbasi</p>
+                <p><b>Director:</b> Bilal Lashari</p>
+                <p>The hero Maula Jatt fights the feared Noori Natt in an epic battle.</p>
+                <p class="price">Ticket Price: Rs. 1500</p>
+            </div>
+        </div>
+
+        <div class="movie" id="m2">
+            <img src="https://upload.wikimedia.org/wikipedia/en/6/69/Punjab_Nahi_Jaungi.jpg">
+            <div class="info">
+                <h1>Punjab Nahi Jaungi</h1>
+                <p><b>Region:</b> Pakistan</p>
+                <p><b>Genre:</b> Comedy</p>
+                <p><b>Duration:</b> 2h 40m</p>
+                <p><b>Cast:</b> Humayun Saeed, Mehwish Hayat, Urwa Hocane</p>
+                <p><b>Director:</b> Nadeem Baig</p>
+                <p>A rich farmer marries a city girl who does not want to live in his village.</p>
+                <p class="price">Ticket Price: Rs. 1200</p>
+            </div>
+        </div>
+
+        <div class="movie" id="m3">
+            <img src="https://upload.wikimedia.org/wikipedia/en/d/df/3_idiots_poster.jpg">
+            <div class="info">
+                <h1>3 Idiots</h1>
+                <p><b>Region:</b> India</p>
+                <p><b>Genre:</b> Comedy</p>
+                <p><b>Duration:</b> 2h 50m</p>
+                <p><b>Cast:</b> Aamir Khan, R. Madhavan, Sharman Joshi</p>
+                <p><b>Director:</b> Rajkumar Hirani</p>
+                <p>Two friends search for their old college friend who taught them to follow their dreams.</p>
+                <p class="price">Ticket Price: Rs. 1300</p>
+            </div>
+        </div>
+
+        <div class="movie" id="m4">
+            <img src="https://upload.wikimedia.org/wikipedia/en/9/99/Dangal_Poster.jpg">
+            <div class="info">
+                <h1>Dangal</h1>
+                <p><b>Region:</b> India</p>
+                <p><b>Genre:</b> Drama</p>
+                <p><b>Duration:</b> 2h 41m</p>
+                <p><b>Cast:</b> Aamir Khan, Fatima Sana Shaikh, Sanya Malhotra</p>
+                <p><b>Director:</b> Nitesh Tiwari</p>
+                <p>A father trains his daughters to become wrestling champions.</p>
+                <p class="price">Ticket Price: Rs. 1300</p>
+            </div>
+        </div>
+
+        <div class="movie" id="m5">
+            <img src="https://upload.wikimedia.org/wikipedia/en/0/0d/Avengers_Endgame_poster.jpg">
+            <div class="info">
+                <h1>Avengers: Endgame</h1>
+                <p><b>Region:</b> America</p>
+                <p><b>Genre:</b> Action</p>
+                <p><b>Duration:</b> 3h 01m</p>
+                <p><b>Cast:</b> Robert Downey Jr., Chris Evans, Scarlett Johansson</p>
+                <p><b>Director:</b> Anthony Russo, Joe Russo</p>
+                <p>The Avengers come together for one last battle against Thanos.</p>
+                <p class="price">Ticket Price: Rs. 1800</p>
+            </div>
+        </div>
+
+        <div class="movie" id="m6">
+            <img src="https://upload.wikimedia.org/wikipedia/en/4/4a/Oppenheimer_%28film%29.jpg">
+            <div class="info">
+                <h1>Oppenheimer</h1>
+                <p><b>Region:</b> America</p>
+                <p><b>Genre:</b> Drama</p>
+                <p><b>Duration:</b> 3h 00m</p>
+                <p><b>Cast:</b> Cillian Murphy, Emily Blunt, Matt Damon</p>
+                <p><b>Director:</b> Christopher Nolan</p>
+                <p>The story of the scientist who made the first atomic bomb.</p>
+                <p class="price">Ticket Price: Rs. 1800</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking form -->
+    <div class="booking">
+        <h2>Book Your Tickets</h2>
+
+        <label>Movie</label>
+        <select id="movie" onchange="total()">
+            <option value="1500">The Legend of Maula Jatt (Rs. 1500)</option>
+            <option value="1200">Punjab Nahi Jaungi (Rs. 1200)</option>
+            <option value="1300">3 Idiots (Rs. 1300)</option>
+            <option value="1300">Dangal (Rs. 1300)</option>
+            <option value="1800">Avengers: Endgame (Rs. 1800)</option>
+            <option value="1800">Oppenheimer (Rs. 1800)</option>
+        </select>
+
+        <label>Date</label>
+        <input type="date" id="date">
+
+        <label>Show Time</label>
+        <select id="time">
+            <option>3:00 PM</option>
+            <option>7:00 PM</option>
+            <option>10:00 PM</option>
+        </select>
+
+        <label>Seat Type</label>
+        <select id="seat" onchange="total()">
+            <option value="0">Standard</option>
+            <option value="500">Gold (+ Rs. 500)</option>
+            <option value="1500">VIP (+ Rs. 1500)</option>
+        </select>
+
+        <label>Number of Tickets</label>
+        <input type="number" id="tickets" value="1" min="1" oninput="total()">
+
+        <h3>Total: Rs. <span id="total">1500</span></h3>
+        <button class="btn" onclick="book()">Confirm Booking</button>
+    </div>
+
+    <div class="footer">
+        <div>
+            <h3>CineTix</h3>
+            <p>Book movie tickets online.</p>
+        </div>
+        <div>
+            <h3>Contact Us</h3>
+            <p>Phone: +92 300 1234567</p>
+            <p>Email: support@cinetix.com</p>
+            <p>Address: Blue Area, Islamabad</p>
+        </div>
+        <div>
+            <h3>Follow Us</h3>
+            <p><a href="https://www.facebook.com/" target="_blank">Facebook</a></p>
+            <p><a href="https://www.instagram.com/" target="_blank">Instagram</a></p>
+            <p><a href="https://x.com/" target="_blank">Twitter</a></p>
+        </div>
+    </div>
+
+    <script src="movie.js"></script>
+</body>
+</html>
