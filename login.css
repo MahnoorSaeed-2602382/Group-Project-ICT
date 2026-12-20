@@ -1,0 +1,104 @@
+/* Page 1: Login / Sign Up */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f0f1f;
+    color: white;
+}
+
+a {
+    color: #ff4d6d;
+    text-decoration: none;
+}
+
+/* Header and navbar */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #1a1a2e;
+}
+
+.logo {
+    color: #ffc107;
+}
+
+.navbar a {
+    color: white;
+    padding: 8px 15px;
+    margin-left: 5px;
+    border-radius: 20px;
+}
+
+.navbar a:hover,
+.navbar .active {
+    background-color: #ff4d6d;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    background-color: #ff4d6d;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #c9184a;
+}
+
+/* Footer */
+.footer {
+    display: flex;
+    justify-content: space-around;
+    padding: 30px;
+    margin-top: 40px;
+    background-color: #1a1a2e;
+}
+
+.footer h3 {
+    color: #ffc107;
+    margin-bottom: 10px;
+}
+
+/* Login box */
+.box {
+    width: 400px;
+    margin: 60px auto;
+    padding: 30px;
+    background-color: #1a1a2e;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.box h2 {
+    color: #ffc107;
+    margin-bottom: 20px;
+}
+
+.box input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #555;
+    border-radius: 5px;
+}
+
+.box .btn {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.hidden {
+    display: none;
+}

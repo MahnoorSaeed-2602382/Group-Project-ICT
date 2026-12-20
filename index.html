@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>CineTix - Login</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+    <div class="header">
+        <h2 class="logo">🎬 CineTix</h2>
+        <div class="navbar">
+            <a href="home.html">Home</a>
+            <a href="categories.html">Categories</a>
+            <a href="movie.html#m1">Book Ticket</a>
+            <a href="index.html" class="active">Login</a>
+        </div>
+    </div>
+
+    <div class="box">
+        <!-- Login form -->
+        <div id="loginBox">
+            <h2>Login</h2>
+            <input type="text" id="loginUser" placeholder="Username">
+            <input type="password" id="loginPass" placeholder="Password">
+            <button class="btn" onclick="login()">Login</button>
+            <p>Don't have an account? <a href="#" onclick="showSignup()">Sign Up</a></p>
+        </div>
+
+        <!-- Sign up form -->
+        <div id="signupBox" class="hidden">
+            <h2>Sign Up</h2>
+            <input type="text" id="name" placeholder="Full Name">
+            <input type="email" id="email" placeholder="Email">
+            <input type="text" id="phone" placeholder="Phone Number">
+            <input type="text" id="signupUser" placeholder="Username">
+            <input type="password" id="signupPass" placeholder="Password">
+            <input type="password" id="confirmPass" placeholder="Confirm Password">
+            <button class="btn" onclick="signup()">Sign Up</button>
+            <p>Already have an account? <a href="#" onclick="showLogin()">Login</a></p>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div>
+            <h3>CineTix</h3>
+            <p>Book movie tickets online.</p>
+        </div>
+        <div>
+            <h3>Contact Us</h3>
+            <p>Phone: +92 300 1234567</p>
+            <p>Email: support@cinetix.com</p>
+            <p>Address: Blue Area, Islamabad</p>
+        </div>
+        <div>
+            <h3>Follow Us</h3>
+            <p><a href="https://www.facebook.com/" target="_blank">Facebook</a></p>
+            <p><a href="https://www.instagram.com/" target="_blank">Instagram</a></p>
+            <p><a href="https://x.com/" target="_blank">Twitter</a></p>
+        </div>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>
