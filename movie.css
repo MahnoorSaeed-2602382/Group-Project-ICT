@@ -1,0 +1,136 @@
+/* Page 4: Movie Details and Booking */
+- {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f0f1f;
+    color: white;
+}
+
+a {
+    color: #ff4d6d;
+    text-decoration: none;
+}
+
+/* Header and navbar */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #1a1a2e;
+}
+
+.logo {
+    color: #ffc107;
+}
+
+.navbar a {
+    color: white;
+    padding: 8px 15px;
+    margin-left: 5px;
+    border-radius: 20px;
+}
+
+.navbar a:hover,
+.navbar .active {
+    background-color: #ff4d6d;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    background-color: #ff4d6d;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #c9184a;
+}
+
+/* Footer */
+.footer {
+    display: flex;
+    justify-content: space-around;
+    padding: 30px;
+    margin-top: 40px;
+    background-color: #1a1a2e;
+}
+
+.footer h3 {
+    color: #ffc107;
+    margin-bottom: 10px;
+}
+
+.back {
+    margin: 30px 40px 0;
+}
+
+/* Movie details: only the clicked movie (#id in the link) is shown */
+.movie {
+    display: none;
+}
+
+.movie:target {
+    display: flex;
+    gap: 30px;
+    margin: 30px 40px;
+    padding: 25px;
+    background-color: #1a1a2e;
+    border-radius: 10px;
+}
+
+.movie img {
+    width: 250px;
+    border-radius: 10px;
+}
+
+.info p {
+    margin: 8px 0;
+}
+
+.price {
+    color: #ffc107;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Booking form */
+.booking {
+    width: 450px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #1a1a2e;
+    border: 2px dashed #ff4d6d;
+    border-radius: 10px;
+}
+
+.booking h2 {
+    color: #ffc107;
+    margin-bottom: 10px;
+}
+
+.booking label {
+    display: block;
+    margin-top: 12px;
+}
+
+.booking input,
+.booking select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+.booking h3 {
+    margin: 15px 0;
+}
